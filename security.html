@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Statement — HTML Viewer Pro</title>
+    <meta name="description" content="Security statement for HTML Viewer Pro Confluence macro by Mucifely Kft.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span> HTML Viewer Pro
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="eula.html">EULA</a>
+                <a href="security.html" class="active">Security</a>
+                <a href="user-guide.html">User Guide</a>
+                <a href="support.html">Support</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-content">
+        <h1>Security Statement</h1>
+        <p class="page-meta">Last Updated: March 20, 2026 · Mucifely Kft. (Hungary)</p>
+
+        <h2>Architecture</h2>
+        <p>HTML Viewer Pro is built on the Atlassian Forge platform, which provides:</p>
+        <ul>
+            <li><strong>Atlassian-hosted execution</strong> — All app code runs on Atlassian's infrastructure</li>
+            <li><strong>No external servers</strong> — We do not operate any servers, databases, or cloud infrastructure</li>
+            <li><strong>Sandboxed rendering</strong> — User-provided HTML is rendered in sandboxed iframes with restricted permissions</li>
+        </ul>
+
+        <h2>Data Security</h2>
+        <ul>
+            <li><strong>No data transmission</strong> — No user data is sent to external servers</li>
+            <li><strong>No data storage outside Atlassian</strong> — All content is stored in Confluence's native macro configuration</li>
+            <li><strong>No credentials stored</strong> — The app does not store any authentication tokens, API keys, or secrets</li>
+            <li><strong>No cookies or local storage</strong> — The app does not use browser storage mechanisms</li>
+        </ul>
+
+        <h2>Authentication &amp; Authorization</h2>
+        <ul>
+            <li>Authentication is handled entirely by Atlassian's Confluence Cloud</li>
+            <li>The app respects Confluence's existing permission model</li>
+            <li>Only users with page view/edit permissions can see/modify macro content</li>
+            <li>The app requires minimal permissions: <code>read:confluence-content.all</code></li>
+        </ul>
+
+        <h2>Sandboxing</h2>
+        <p>User-provided code is executed within sandboxed iframes with the following restrictions:</p>
+        <ul>
+            <li><code>sandbox="allow-scripts allow-same-origin"</code> attribute on iframes</li>
+            <li>Forge's own Custom UI iframe sandboxing</li>
+            <li>JavaScript errors are caught and displayed gracefully</li>
+        </ul>
+
+        <h2>Vulnerability Management</h2>
+        <ul>
+            <li>Dependencies are regularly updated</li>
+            <li>We monitor Atlassian's security advisories</li>
+            <li>Critical vulnerabilities are patched within 48 hours</li>
+        </ul>
+
+        <h2>Incident Response</h2>
+        <p>In the event of a security incident:</p>
+        <ol>
+            <li>We will notify affected users via the Marketplace listing</li>
+            <li>We will work with Atlassian's security team to resolve issues</li>
+            <li>We will provide updates within 24 hours of discovery</li>
+        </ol>
+
+        <h2>Contact</h2>
+        <div class="contact-card">
+            <p><strong>Company:</strong> Mucifely Kft.</p>
+            <p><strong>Country:</strong> Hungary</p>
+            <p><strong>Security Contact:</strong> <a href="mailto:rowland.waterman@gmail.com">rowland.waterman@gmail.com</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-links">
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="eula.html">EULA</a>
+                <a href="security.html">Security</a>
+                <a href="user-guide.html">User Guide</a>
+                <a href="support.html">Support</a>
+            </div>
+            <p>&copy; 2026 Mucifely Kft. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

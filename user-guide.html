@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Guide — HTML Viewer Pro</title>
+    <meta name="description" content="User guide for HTML Viewer Pro — how to embed HTML, CSS and JavaScript in Confluence pages.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span> HTML Viewer Pro
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="eula.html">EULA</a>
+                <a href="security.html">Security</a>
+                <a href="user-guide.html" class="active">User Guide</a>
+                <a href="support.html">Support</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-content">
+        <h1>User Guide</h1>
+        <p class="page-meta">HTML Viewer Pro — Embed custom HTML, CSS & JavaScript in Confluence</p>
+
+        <h2>Getting Started</h2>
+        <p>HTML Viewer Pro lets you embed custom HTML, CSS, and JavaScript directly in your Confluence pages. Use it for dashboards, widgets, styled content, or any web content you need.</p>
+
+        <h2>How to Use</h2>
+
+        <h3>1. Insert the Macro</h3>
+        <ol>
+            <li>Open a Confluence page in edit mode</li>
+            <li>Type <code>/</code> to open the quick insert menu</li>
+            <li>Search for <strong>"HTML Viewer Pro"</strong></li>
+            <li>Click to insert the macro</li>
+        </ol>
+
+        <h3>2. Write Your Code</h3>
+        <p>The configuration editor opens automatically with three tabs:</p>
+        <ul>
+            <li><strong>HTML</strong> — Write your HTML markup</li>
+            <li><strong>CSS</strong> — Add styles for your content</li>
+            <li><strong>JavaScript</strong> — Add interactivity with JS</li>
+        </ul>
+
+        <h3>3. Preview</h3>
+        <p>Click the <strong>Preview</strong> tab to see how your content will look before saving.</p>
+
+        <h3>4. Save</h3>
+        <p>Click <strong>Save</strong> to close the editor and insert your content into the page. The content renders immediately on the page.</p>
+
+        <h3>5. Edit Later</h3>
+        <p>To edit the code later, click on the macro in the Confluence editor and select the configuration option.</p>
+
+        <h2>Configuration Options</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Option</th>
+                    <th>Description</th>
+                    <th>Default</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Height</strong></td>
+                    <td>Set the height of the rendered content in pixels (100–3000)</td>
+                    <td>400px</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Examples</h2>
+
+        <h3>Simple Styled Content</h3>
+        <p><strong>HTML:</strong></p>
+        <pre><code>&lt;div class="card"&gt;
+  &lt;h2&gt;Welcome!&lt;/h2&gt;
+  &lt;p&gt;This is a custom styled card.&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+
+        <p><strong>CSS:</strong></p>
+        <pre><code>.card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.card h2 { margin-top: 0; }</code></pre>
+
+        <h3>Interactive Counter</h3>
+        <p><strong>HTML:</strong></p>
+        <pre><code>&lt;div id="counter"&gt;
+  &lt;h2&gt;Count: &lt;span id="count"&gt;0&lt;/span&gt;&lt;/h2&gt;
+  &lt;button onclick="increment()"&gt;+1&lt;/button&gt;
+  &lt;button onclick="decrement()"&gt;-1&lt;/button&gt;
+&lt;/div&gt;</code></pre>
+
+        <p><strong>JavaScript:</strong></p>
+        <pre><code>let count = 0;
+function increment() {
+  count++;
+  document.getElementById('count').textContent = count;
+}
+function decrement() {
+  count--;
+  document.getElementById('count').textContent = count;
+}</code></pre>
+
+        <h2>FAQ</h2>
+
+        <h3>Is my code secure?</h3>
+        <p>Your HTML/CSS/JS is rendered inside a sandboxed iframe. It cannot access the parent Confluence page or other macros.</p>
+
+        <h3>Where is my code stored?</h3>
+        <p>Your code is stored directly in the Confluence page as part of the macro configuration. It is not sent to any external server.</p>
+
+        <h3>What happens if my JavaScript has an error?</h3>
+        <p>Errors are caught and displayed inline with a friendly error message. They won't affect the rest of the Confluence page.</p>
+
+        <h3>Can I use external libraries?</h3>
+        <p>You can include external scripts and stylesheets via <code>&lt;script&gt;</code> and <code>&lt;link&gt;</code> tags in your HTML, subject to Content Security Policy restrictions.</p>
+
+        <h3>What's the maximum code length?</h3>
+        <p>There is a practical limit based on Confluence's macro configuration storage. We recommend keeping total code under 100KB. For larger content, consider linking to external resources.</p>
+
+        <h2>Support</h2>
+        <div class="contact-card">
+            <p><strong>Company:</strong> Mucifely Kft. (Hungary)</p>
+            <p><strong>Email:</strong> <a href="mailto:rowland.waterman@gmail.com">rowland.waterman@gmail.com</a></p>
+            <p>We aim to respond to support requests within 2 business days.</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-links">
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="eula.html">EULA</a>
+                <a href="security.html">Security</a>
+                <a href="user-guide.html">User Guide</a>
+                <a href="support.html">Support</a>
+            </div>
+            <p>&copy; 2026 Mucifely Kft. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
